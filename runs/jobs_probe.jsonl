@@ -1,0 +1,10 @@
+{"tag": "push-t30-none", "script": "wm.py", "args": {"task": "push", "traj": 30}}
+{"tag": "push-t30-wd0.3", "script": "wm.py", "args": {"task": "push", "traj": 30, "wd": 0.3}}
+{"tag": "push-t30-do0.2", "script": "wm.py", "args": {"task": "push", "traj": 30, "dropout": 0.2}}
+{"tag": "push-t30-in0.3", "script": "wm.py", "args": {"task": "push", "traj": 30, "in_noise": 0.3}}
+{"tag": "push-t30-ens5", "script": "wm.py", "args": {"task": "push", "traj": 30, "ens": 5}}
+{"tag": "wind-t30-none", "script": "wm.py", "args": {"task": "wind", "traj": 30}}
+{"tag": "wind-t30-wd0.3", "script": "wm.py", "args": {"task": "wind", "traj": 30, "wd": 0.3}}
+{"tag": "wind-t30-do0.2", "script": "wm.py", "args": {"task": "wind", "traj": 30, "dropout": 0.2}}
+{"tag": "wind-t30-in0.3", "script": "wm.py", "args": {"task": "wind", "traj": 30, "in_noise": 0.3}}
+{"tag": "wind-t30-ens5", "script": "wm.py", "args": {"task": "wind", "traj": 30, "ens": 5}}

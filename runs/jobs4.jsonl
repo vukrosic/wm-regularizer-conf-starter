@@ -1,0 +1,200 @@
+{"tag": "push-t30-wd0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "wd": 0.03}}
+{"tag": "push-t30-wd0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "wd": 0.1}}
+{"tag": "push-t30-wd0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "wd": 0.3}}
+{"tag": "push-t30-do0.05-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "dropout": 0.05}}
+{"tag": "push-t30-do0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "dropout": 0.1}}
+{"tag": "push-t30-do0.2-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "dropout": 0.2}}
+{"tag": "push-t30-in0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "in_noise": 0.03}}
+{"tag": "push-t30-in0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "in_noise": 0.1}}
+{"tag": "push-t30-in0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "in_noise": 0.3}}
+{"tag": "push-t30-do0.4-st3000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 3000, "dropout": 0.4}}
+{"tag": "push-t30-do0.4-st6000", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "dropout": 0.4}}
+{"tag": "push-t100-wd0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "wd": 0.03}}
+{"tag": "push-t100-wd0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "wd": 0.1}}
+{"tag": "push-t100-wd0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "wd": 0.3}}
+{"tag": "push-t100-do0.05-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "dropout": 0.05}}
+{"tag": "push-t100-do0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "dropout": 0.1}}
+{"tag": "push-t100-do0.2-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "dropout": 0.2}}
+{"tag": "push-t100-in0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "in_noise": 0.03}}
+{"tag": "push-t100-in0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "in_noise": 0.1}}
+{"tag": "push-t100-in0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "in_noise": 0.3}}
+{"tag": "push-t100-do0.4-st3000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 3000, "dropout": 0.4}}
+{"tag": "push-t100-do0.4-st6000", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "dropout": 0.4}}
+{"tag": "push-t300-wd0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "wd": 0.03}}
+{"tag": "push-t300-wd0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "wd": 0.1}}
+{"tag": "push-t300-wd0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "wd": 0.3}}
+{"tag": "push-t300-do0.05-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "dropout": 0.05}}
+{"tag": "push-t300-do0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "dropout": 0.1}}
+{"tag": "push-t300-do0.2-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "dropout": 0.2}}
+{"tag": "push-t300-in0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "in_noise": 0.03}}
+{"tag": "push-t300-in0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "in_noise": 0.1}}
+{"tag": "push-t300-in0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "in_noise": 0.3}}
+{"tag": "push-t300-do0.4-st3000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 3000, "dropout": 0.4}}
+{"tag": "push-t300-do0.4-st6000", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "dropout": 0.4}}
+{"tag": "push-t1500-none-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000}}
+{"tag": "push-t1500-wd0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "wd": 0.03}}
+{"tag": "push-t1500-wd0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "wd": 0.1}}
+{"tag": "push-t1500-wd0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "wd": 0.3}}
+{"tag": "push-t1500-do0.05-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "dropout": 0.05}}
+{"tag": "push-t1500-do0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "dropout": 0.1}}
+{"tag": "push-t1500-do0.2-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "dropout": 0.2}}
+{"tag": "push-t1500-in0.03-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "in_noise": 0.03}}
+{"tag": "push-t1500-in0.1-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "in_noise": 0.1}}
+{"tag": "push-t1500-in0.3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "in_noise": 0.3}}
+{"tag": "push-t1500-do0.4-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "dropout": 0.4}}
+{"tag": "push-t1500-none-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000}}
+{"tag": "push-t1500-wd0.03-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "wd": 0.03}}
+{"tag": "push-t1500-wd0.1-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "wd": 0.1}}
+{"tag": "push-t1500-wd0.3-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "wd": 0.3}}
+{"tag": "push-t1500-do0.05-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "dropout": 0.05}}
+{"tag": "push-t1500-do0.1-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "dropout": 0.1}}
+{"tag": "push-t1500-do0.2-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "dropout": 0.2}}
+{"tag": "push-t1500-in0.03-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "in_noise": 0.03}}
+{"tag": "push-t1500-in0.1-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "in_noise": 0.1}}
+{"tag": "push-t1500-in0.3-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "in_noise": 0.3}}
+{"tag": "push-t1500-do0.4-st6000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "dropout": 0.4}}
+{"tag": "push-t1500-ens3-st3000", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 3000, "ens": 3}}
+{"tag": "wind-t30-wd0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "wd": 0.03}}
+{"tag": "wind-t30-wd0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "wd": 0.1}}
+{"tag": "wind-t30-wd0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "wd": 0.3}}
+{"tag": "wind-t30-do0.05-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "dropout": 0.05}}
+{"tag": "wind-t30-do0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "dropout": 0.1}}
+{"tag": "wind-t30-do0.2-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "dropout": 0.2}}
+{"tag": "wind-t30-in0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "in_noise": 0.03}}
+{"tag": "wind-t30-in0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "in_noise": 0.1}}
+{"tag": "wind-t30-in0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "in_noise": 0.3}}
+{"tag": "wind-t30-do0.4-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 3000, "dropout": 0.4}}
+{"tag": "wind-t30-do0.4-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "dropout": 0.4}}
+{"tag": "wind-t100-wd0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "wd": 0.03}}
+{"tag": "wind-t100-wd0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "wd": 0.1}}
+{"tag": "wind-t100-wd0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "wd": 0.3}}
+{"tag": "wind-t100-do0.05-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "dropout": 0.05}}
+{"tag": "wind-t100-do0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "dropout": 0.1}}
+{"tag": "wind-t100-do0.2-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "dropout": 0.2}}
+{"tag": "wind-t100-in0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "in_noise": 0.03}}
+{"tag": "wind-t100-in0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "in_noise": 0.1}}
+{"tag": "wind-t100-in0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "in_noise": 0.3}}
+{"tag": "wind-t100-do0.4-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 3000, "dropout": 0.4}}
+{"tag": "wind-t100-do0.4-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "dropout": 0.4}}
+{"tag": "wind-t300-wd0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "wd": 0.03}}
+{"tag": "wind-t300-wd0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "wd": 0.1}}
+{"tag": "wind-t300-wd0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "wd": 0.3}}
+{"tag": "wind-t300-do0.05-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "dropout": 0.05}}
+{"tag": "wind-t300-do0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "dropout": 0.1}}
+{"tag": "wind-t300-do0.2-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "dropout": 0.2}}
+{"tag": "wind-t300-in0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "in_noise": 0.03}}
+{"tag": "wind-t300-in0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "in_noise": 0.1}}
+{"tag": "wind-t300-in0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "in_noise": 0.3}}
+{"tag": "wind-t300-do0.4-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 3000, "dropout": 0.4}}
+{"tag": "wind-t300-do0.4-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "dropout": 0.4}}
+{"tag": "wind-t1500-none-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000}}
+{"tag": "wind-t1500-wd0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "wd": 0.03}}
+{"tag": "wind-t1500-wd0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "wd": 0.1}}
+{"tag": "wind-t1500-wd0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "wd": 0.3}}
+{"tag": "wind-t1500-do0.05-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "dropout": 0.05}}
+{"tag": "wind-t1500-do0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "dropout": 0.1}}
+{"tag": "wind-t1500-do0.2-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "dropout": 0.2}}
+{"tag": "wind-t1500-in0.03-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "in_noise": 0.03}}
+{"tag": "wind-t1500-in0.1-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "in_noise": 0.1}}
+{"tag": "wind-t1500-in0.3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "in_noise": 0.3}}
+{"tag": "wind-t1500-do0.4-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "dropout": 0.4}}
+{"tag": "wind-t1500-none-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000}}
+{"tag": "wind-t1500-wd0.03-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "wd": 0.03}}
+{"tag": "wind-t1500-wd0.1-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "wd": 0.1}}
+{"tag": "wind-t1500-wd0.3-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "wd": 0.3}}
+{"tag": "wind-t1500-do0.05-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "dropout": 0.05}}
+{"tag": "wind-t1500-do0.1-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "dropout": 0.1}}
+{"tag": "wind-t1500-do0.2-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "dropout": 0.2}}
+{"tag": "wind-t1500-in0.03-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "in_noise": 0.03}}
+{"tag": "wind-t1500-in0.1-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "in_noise": 0.1}}
+{"tag": "wind-t1500-in0.3-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "in_noise": 0.3}}
+{"tag": "wind-t1500-do0.4-st6000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "dropout": 0.4}}
+{"tag": "wind-t1500-ens3-st3000", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 3000, "ens": 3}}
+{"tag": "push-t30-none-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1}}
+{"tag": "push-t30-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "push-t30-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "push-t30-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "push-t30-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "push-t30-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "push-t30-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "push-t30-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "push-t30-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "push-t30-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "push-t30-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
+{"tag": "push-t100-none-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1}}
+{"tag": "push-t100-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "push-t100-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "push-t100-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "push-t100-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "push-t100-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "push-t100-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "push-t100-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "push-t100-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "push-t100-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "push-t100-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
+{"tag": "push-t300-none-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1}}
+{"tag": "push-t300-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "push-t300-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "push-t300-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "push-t300-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "push-t300-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "push-t300-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "push-t300-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "push-t300-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "push-t300-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "push-t300-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
+{"tag": "push-t1500-none-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1}}
+{"tag": "push-t1500-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "push-t1500-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "push-t1500-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "push-t1500-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "push-t1500-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "push-t1500-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "push-t1500-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "push-t1500-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "push-t1500-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "push-t1500-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "push", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
+{"tag": "wind-t30-none-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1}}
+{"tag": "wind-t30-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "wind-t30-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "wind-t30-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "wind-t30-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "wind-t30-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "wind-t30-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "wind-t30-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "wind-t30-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "wind-t30-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "wind-t30-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
+{"tag": "wind-t100-none-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1}}
+{"tag": "wind-t100-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "wind-t100-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "wind-t100-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "wind-t100-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "wind-t100-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "wind-t100-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "wind-t100-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "wind-t100-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "wind-t100-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "wind-t100-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
+{"tag": "wind-t300-none-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1}}
+{"tag": "wind-t300-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "wind-t300-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "wind-t300-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "wind-t300-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "wind-t300-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "wind-t300-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "wind-t300-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "wind-t300-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "wind-t300-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "wind-t300-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
+{"tag": "wind-t1500-none-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1}}
+{"tag": "wind-t1500-wd0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "wd": 0.03}}
+{"tag": "wind-t1500-wd0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "wd": 0.1}}
+{"tag": "wind-t1500-wd0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "wd": 0.3}}
+{"tag": "wind-t1500-do0.05-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.05}}
+{"tag": "wind-t1500-do0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.1}}
+{"tag": "wind-t1500-do0.2-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.2}}
+{"tag": "wind-t1500-in0.03-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "in_noise": 0.03}}
+{"tag": "wind-t1500-in0.1-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "in_noise": 0.1}}
+{"tag": "wind-t1500-in0.3-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "in_noise": 0.3}}
+{"tag": "wind-t1500-do0.4-st6000-e1", "script": "wm.py", "args": {"task": "wind", "traj": 1500, "steps": 6000, "ep_set": 1, "dropout": 0.4}}
